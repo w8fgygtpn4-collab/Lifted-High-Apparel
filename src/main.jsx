@@ -36,7 +36,6 @@ function useScrollMotion() {
 }
 
 const navigationLinks = [
-  ['Shop', '/shop'],
   ['Rooted', '/rooted'],
   ['Mountains', '/mountains'],
   ['Made New', '/made-new'],
@@ -140,7 +139,7 @@ function Footer() {
         <nav className="footer-links" aria-label="Footer collections">
           <h2>Shop</h2>
           <a href="/shop">Shop all</a>
-          {navigationLinks.slice(1,-1).map(([label,url])=>(
+          {navigationLinks.slice(0,-1).map(([label,url])=>(
             <a href={url} key={url}>{label}</a>
           ))}
         </nav>
