@@ -236,3 +236,7 @@
 @media (prefers-reduced-motion: no-preference) {
   :root:has(.home-scroll) { scroll-behavior: smooth }
 }
+
+@media (max-width: 760px) {
+  .drawer[aria-label="Navigation"] { width: min(82vw, 360px) }
+}
