@@ -345,3 +345,13 @@
   from { opacity: 0; transform: translateY(clamp(32px, 7vh, 68px)) }
   to { opacity: 1; transform: translateY(0) }
 }
+
+/* Keep the sunlit ridge in view on the wide banner and the narrower card. */
+[data-collection="mountains"] > img { object-position: 50% 64% }
+.collection-banner[data-collection="mountains"] .tile-shade {
+  background: linear-gradient(90deg, rgba(12, 24, 24, .48), transparent 72%),
+              linear-gradient(0deg, rgba(9, 24, 16, .52), transparent 85%);
+}
+.collection-tile[data-collection="mountains"] .tile-shade {
+  background: linear-gradient(0deg, rgba(9, 24, 16, .82), rgba(9, 24, 16, .44) 40%, transparent 79%);
+}

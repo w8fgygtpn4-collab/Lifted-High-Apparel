@@ -19,7 +19,7 @@ export const collections = [
   {
     slug: 'mountains', name: 'MOUNTAINS', verse: 'Matthew 17:20',
     description: 'Outdoor-inspired pieces for the open trail and the days that ask you to trust God uphill.',
-    image: '/images/alpine-climb.webp', imageAlt: 'A hiker ascending a rocky ridge below an alpine peak',
+    image: '/images/mountains-clouds.webp', imageAlt: 'Sunlight on snow-covered peaks rising through clouds',
   },
   {
     slug: 'made-new', name: 'MADE NEW', verse: '2 Corinthians 5:17',
