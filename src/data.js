@@ -14,7 +14,7 @@ export const collections = [
   {
     slug: 'rooted', name: 'ROOTED', verse: 'Colossians 2:7',
     description: 'Everyday pieces that remind you to stay grounded in Christ as you grow.',
-    image: '/images/rooted-shore.webp', imageAlt: 'A spreading tree beside a sandy shore under a pink sky',
+    image: '/images/rooted-shore.webp?v=0c047aa9', imageAlt: 'A spreading tree beside a sandy shore under a pink sky',
   },
   {
     slug: 'mountains', name: 'MOUNTAINS', verse: 'Matthew 17:20',
