@@ -83,10 +83,10 @@
   z-index: -1;
 }
 
-.home-cover > img { object-fit: cover; object-position: 58% center }
+.home-cover > img { object-fit: cover; object-position: center }
 .home-cover::after {
   content: "";
-  background: linear-gradient(0deg, #101a15a6, transparent 32%), #101a1559;
+  background: linear-gradient(180deg, rgba(25, 16, 12, .06), rgba(25, 16, 12, .32) 44%, rgba(25, 16, 12, .24) 64%, rgba(25, 16, 12, .32));
 }
 
 .home-brand { text-align: center; padding: 0 52px }

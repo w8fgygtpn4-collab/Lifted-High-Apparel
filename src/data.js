@@ -1,5 +1,5 @@
 export const brandPhotos = {
-  hero: { src: '/images/dawn-overlook.webp', alt: 'A hiker overlooking an evergreen valley at dawn' },
+  hero: { src: '/images/sunset-above-clouds.webp', alt: 'An orange sunset above layers of clouds and distant ridges' },
   storyPreview: { src: '/images/lakeside-pause.webp', alt: 'A backpacker resting on a boulder beside a quiet lake' },
   story: { src: '/images/woodland-walk.webp', alt: 'Two hikers walking through sunlit woods' },
   gallery: [
