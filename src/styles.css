@@ -355,3 +355,13 @@
 .collection-tile[data-collection="mountains"] .tile-shade {
   background: linear-gradient(0deg, rgba(9, 24, 16, .82), rgba(9, 24, 16, .44) 40%, transparent 79%);
 }
+
+/* Keep the tree and shoreline in the wide crop, with contrast for the white lettering. */
+[data-collection="rooted"] > img { object-position: 30% 57% }
+.collection-banner[data-collection="rooted"] .tile-shade {
+  background: linear-gradient(90deg, rgba(13, 25, 17, .52), transparent 74%),
+              linear-gradient(0deg, rgba(13, 25, 17, .56), transparent 82%);
+}
+.collection-tile[data-collection="rooted"] .tile-shade {
+  background: linear-gradient(0deg, rgba(13, 25, 17, .8), rgba(13, 25, 17, .47) 42%, transparent 76%);
+}
