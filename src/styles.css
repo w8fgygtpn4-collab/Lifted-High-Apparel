@@ -365,3 +365,20 @@
 .collection-tile[data-collection="rooted"] .tile-shade {
   background: linear-gradient(0deg, rgba(13, 25, 17, .8), rgba(13, 25, 17, .47) 42%, transparent 76%);
 }
+
+/* Keep the flower above the text when the portrait is cropped to a banner. */
+.collection-banner[data-collection="made-new"] > img { object-position: 50% 41.5% }
+.collection-banner[data-collection="made-new"] .tile-shade {
+  background: linear-gradient(90deg, rgba(14, 24, 31, .65), transparent 55%),
+              linear-gradient(0deg, rgba(14, 24, 31, .57), transparent 68%);
+}
+.collection-tile[data-collection="made-new"] > img { object-position: 50% 55% }
+.collection-tile[data-collection="made-new"] .tile-shade {
+  background: linear-gradient(0deg, rgba(13, 25, 17, .83), rgba(13, 25, 17, .48) 38%, transparent 65%);
+}
+@media (max-width: 1200px) {
+  .collection-banner[data-collection="made-new"] > img { object-position: 50% calc(41.5% - 55px) }
+  .collection-banner[data-collection="made-new"] .tile-shade {
+    background: linear-gradient(0deg, rgba(13, 25, 17, .86), rgba(13, 25, 17, .54) 46%, transparent 70%);
+  }
+}

@@ -24,7 +24,7 @@ export const collections = [
   {
     slug: 'made-new', name: 'MADE NEW', verse: '2 Corinthians 5:17',
     description: 'Pieces inspired by new life in Christ and the freedom to grow into who God made you to be.',
-    image: '/images/morning-meadow.webp', imageAlt: 'Warm morning light spreading over a misty meadow',
+    image: '/images/made-new-primrose.webp', imageAlt: 'A pink evening primrose opening above sunlit grass against a blue sky',
   },
 ];
 export let products = [
