@@ -1,5 +1,5 @@
 export const brandPhotos = {
-  hero: { src: '/images/sunset-above-clouds.webp', alt: 'An orange sunset above layers of clouds and distant ridges' },
+  hero: { src: '/images/marsh-river.webp', alt: 'A quiet river winding between moss-draped trees' },
   storyPreview: { src: '/images/lakeside-pause.webp', alt: 'A backpacker resting on a boulder beside a quiet lake' },
   story: { src: '/images/woodland-walk.webp', alt: 'Two hikers walking through sunlit woods' },
   gallery: [
@@ -14,7 +14,7 @@ export const collections = [
   {
     slug: 'rooted', name: 'ROOTED', verse: 'Colossians 2:7',
     description: 'Everyday pieces that remind you to stay grounded in Christ as you grow.',
-    image: '/images/rooted-shore.webp?v=0c047aa9', imageAlt: 'A spreading tree beside a sandy shore under a pink sky',
+    image: '/images/rooted-forest.webp', imageAlt: 'Golden autumn trees along a wooded shoreline',
   },
   {
     slug: 'mountains', name: 'MOUNTAINS', verse: 'Matthew 17:20',
@@ -24,7 +24,7 @@ export const collections = [
   {
     slug: 'made-new', name: 'MADE NEW', verse: '2 Corinthians 5:17',
     description: 'Pieces inspired by new life in Christ and the freedom to grow into who God made you to be.',
-    image: '/images/made-new-primrose.webp', imageAlt: 'A pink evening primrose opening above sunlit grass against a blue sky',
+    image: '/images/made-new-wildflowers.webp', imageAlt: 'Yellow black-eyed Susans in the sunlight',
   },
 ];
 export let products = [

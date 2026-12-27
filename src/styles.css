@@ -83,10 +83,10 @@
   z-index: -1;
 }
 
-.home-cover > img { object-fit: cover; object-position: center }
+.home-cover > img { object-fit: cover; object-position: 50% 52% }
 .home-cover::after {
   content: "";
-  background: linear-gradient(180deg, rgba(25, 16, 12, .06), rgba(25, 16, 12, .32) 44%, rgba(25, 16, 12, .24) 64%, rgba(25, 16, 12, .32));
+  background: linear-gradient(180deg, #101a151a, #101a1559 48%, #101a1540 68%, #101a1599);
 }
 
 .home-brand { text-align: center; padding: 0 52px }
@@ -356,8 +356,8 @@
   background: linear-gradient(0deg, rgba(9, 24, 16, .82), rgba(9, 24, 16, .44) 40%, transparent 79%);
 }
 
-/* Keep the tree and shoreline in the wide crop, with contrast for the white lettering. */
-[data-collection="rooted"] > img { object-position: 30% 57% }
+/* Keep the autumn canopy in the wide crop, with contrast for the white lettering. */
+[data-collection="rooted"] > img { object-position: 50% 63% }
 .collection-banner[data-collection="rooted"] .tile-shade {
   background: linear-gradient(90deg, rgba(13, 25, 17, .52), transparent 74%),
               linear-gradient(0deg, rgba(13, 25, 17, .56), transparent 82%);
@@ -367,17 +367,17 @@
 }
 
 /* Keep the flower above the text when the portrait is cropped to a banner. */
-.collection-banner[data-collection="made-new"] > img { object-position: 50% 41.5% }
+.collection-banner[data-collection="made-new"] > img { object-position: 50% 39% }
 .collection-banner[data-collection="made-new"] .tile-shade {
   background: linear-gradient(90deg, rgba(14, 24, 31, .65), transparent 55%),
               linear-gradient(0deg, rgba(14, 24, 31, .57), transparent 68%);
 }
-.collection-tile[data-collection="made-new"] > img { object-position: 50% 55% }
+.collection-tile[data-collection="made-new"] > img { object-position: 45% 49% }
 .collection-tile[data-collection="made-new"] .tile-shade {
   background: linear-gradient(0deg, rgba(13, 25, 17, .83), rgba(13, 25, 17, .48) 38%, transparent 65%);
 }
 @media (max-width: 1200px) {
-  .collection-banner[data-collection="made-new"] > img { object-position: 50% calc(41.5% - 55px) }
+  .collection-banner[data-collection="made-new"] > img { object-position: 50% max(100%, 39% - 73px) }
   .collection-banner[data-collection="made-new"] .tile-shade {
     background: linear-gradient(0deg, rgba(13, 25, 17, .86), rgba(13, 25, 17, .54) 46%, transparent 70%);
   }
